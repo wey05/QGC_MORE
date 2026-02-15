@@ -1,0 +1,67 @@
+{
+    "version":      1,
+    "fileType":  "FactMetaData",
+    "QGC.MetaData.Facts":
+[
+{
+    "name":                 "ntripServerConnectEnabled",
+    "shortDesc":     "开启",
+    "longDesc":      "Connect to NTRIP server using specified address/port",
+    "type":                 "bool",
+    "default":         true,
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripServerHostAddress",
+    "shortDesc":     "服务地址",
+    "type":                 "string",
+    "default":         "203.107.45.154",
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripServerPort",
+    "shortDesc":     "端口",
+    "type":                 "string",
+    "default":         8002,
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripUsername",
+    "shortDesc":     "帐号",
+    "type":                 "string",
+    "default":         "qxvswp004528",
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripPassword",
+    "shortDesc":     "密码",
+    "type":                 "string",
+    "default":         "ac4e726",
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripMountpoint",
+    "shortDesc":     "挂载点",
+    "longDesc":      "NTRIP Mount Point. Leave blank for RTCM over TCP",
+    "type":                 "string",
+    "default":         "AUTO",
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripWhitelist",
+    "shortDesc":     "消息白名单",
+    "longDesc":      "RTCM Messages to send over mavlink. Leave blank for all messages",
+    "type":                 "string",
+    "default":         "",
+    "qgcRebootRequired":    true
+},
+{
+    "name":                 "ntripEnableVRS",
+    "shortDesc":     "Enable NTRIP VRS",
+    "longDesc":      "Check to Enable VRS RTK",
+    "type":                 "bool",
+    "default":         false,
+    "qgcRebootRequired":    true
+}
+]
+}
