@@ -222,5 +222,6 @@
         <file>image_add/状态.png</file>
         <file>image_add/数据面板边框.png</file>
         <file>resources/icons/qgroundcontrol.ico</file>
+        <file>image_add/Gather.png</file>
     </qresource>
 </RCC>

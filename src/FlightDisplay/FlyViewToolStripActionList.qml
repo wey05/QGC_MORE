@@ -27,6 +27,11 @@ ToolStripActionList {
         GuidedActionTakeoff { },
         GuidedActionLand { },
         GuidedActionRTL { },
+        ToolStripAction {
+            text:           qsTr("集结")
+            iconSource:     "/qmlimages/image_add/Gather.png"
+            onTriggered:    console.log("Gather button clicked")
+        },
         GuidedActionPause { },
         GuidedActionActionList { },
         ToolStripAction {
