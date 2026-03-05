@@ -430,6 +430,7 @@ contains (DEFINES, QGC_ENABLE_PAIRING) {
 #
 
 HEADERS += \
+    src/AIPlanning/LLMInterface.h \
     src/SimpleTest/SimpleTest.h\
     src/AnalyzeView/Mavlinktest.h\
     src/AnalyzeView/Swarm.h\
@@ -447,6 +448,7 @@ contains (DEFINES, QGC_ENABLE_PAIRING) {
 }
 
 SOURCES += \
+    src/AIPlanning/LLMInterface.cc \
     src/SimpleTest/SimpleTest.cpp\
     src/AnalyzeView/Mavlinktest.cpp\
     src/AnalyzeView/Swarm.cpp\
